@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+build/
+dist/
+
+# Node
+node_modules/
+.next/
+.vite/
+coverage/
+npm-debug.log*
+
+# Tools
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets: never commit keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Real client data must never be committed to this repo
+client-data/
+*.sqlite
+*.sqlite3
+*.db
